@@ -3,10 +3,10 @@ import re
 def main():
     code = input("Hexadecimal color code: ")
     
-    pattern = r"#"
+    pattern = r"^#[0-9a-fA-F]{6}$"
     match = re.search(pattern, code)
     if match:
-        print(f"Valid. MAtched with {match.group()}")
+        print(f"Valid. Matched with {match.group()}")
     else:
         print("Invalid.")
 
